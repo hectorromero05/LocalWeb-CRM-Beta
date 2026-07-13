@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+.vercel/
+.agents/
+node_modules/
+dist/
+exports/
+exportaciones/
+*.xls
+*.xlsx
+*.csv
+!data/
+!data/prospectos_demo.xlsx
